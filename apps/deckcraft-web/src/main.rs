@@ -29,6 +29,8 @@ mod host;
 mod presenter;
 #[cfg(target_arch = "wasm32")]
 mod web;
+#[cfg(target_arch = "wasm32")]
+mod helply_fonts;
 
 #[cfg(target_arch = "wasm32")]
 fn main() {
